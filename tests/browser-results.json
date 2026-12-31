@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "status": "NOT_RUN",
+  "tests_completed": 0,
+  "reason": "Local Chromium executable is missing. Official Playwright browser download returned HTTP 403 (environment network restriction). Cloud browser could not connect to the local workspace server.",
+  "prepared_suite": "tests/peschitta-browser.cjs",
+  "pending": [
+    "Real browser service-worker lifecycle and offline reload",
+    "Functional study UI and Syriac display",
+    "Mobile layout at 390px",
+    "Actual device RAM/renderer stability",
+    "Browser load-time benchmark",
+    "Firefox and WebKit/Safari compatibility"
+  ]
+}

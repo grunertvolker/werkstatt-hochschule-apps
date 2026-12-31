@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-31",
+  "node": "v24.24.0",
+  "browserTests": "NOT RUN: local Chromium missing; download blocked; cloud browser cannot reach local server",
+  "tests": [
+    {
+      "name": "Original packages: 8 exact sizes, hashes, total and unchanged Git blobs",
+      "status": "PASS",
+      "ms": 416
+    },
+    {
+      "name": "Full 140950653-byte load: bounded concurrency, byte progress, verified disk cache",
+      "status": "PASS",
+      "ms": 886
+    },
+    {
+      "name": "Worker installation caches only three small shell files",
+      "status": "PASS",
+      "ms": 8
+    },
+    {
+      "name": "Reject http data; retry reuses complete packages",
+      "status": "PASS",
+      "ms": 112
+    },
+    {
+      "name": "Reject short data; retry reuses complete packages",
+      "status": "PASS",
+      "ms": 144
+    },
+    {
+      "name": "Reject long data; retry reuses complete packages",
+      "status": "PASS",
+      "ms": 135
+    },
+    {
+      "name": "Reject corrupt data; retry reuses complete packages",
+      "status": "PASS",
+      "ms": 137
+    },
+    {
+      "name": "Cancellation joins workers before retry; resumes cached packages",
+      "status": "PASS",
+      "ms": 183
+    },
+    {
+      "name": "Low quota detected before any package fetch",
+      "status": "PASS",
+      "ms": 7
+    },
+    {
+      "name": "QuotaExceededError on cache.put leaves no verified partial package",
+      "status": "PASS",
+      "ms": 32
+    },
+    {
+      "name": "Service worker failure offers fallback without starting package fetch",
+      "status": "PASS",
+      "ms": 7
+    },
+    {
+      "name": "Fallback preserves UTF-8 bytes/order and does not create offline packages",
+      "status": "PASS",
+      "ms": 110
+    },
+    {
+      "name": "Reduced-memory hint selects one transfer",
+      "status": "PASS",
+      "ms": 203
+    },
+    {
+      "name": "Three-transfer option respects chosen concurrency",
+      "status": "PASS",
+      "ms": 81
+    },
+    {
+      "name": "Missing offline package redirects; only missing is refetched",
+      "status": "PASS",
+      "ms": 137
+    },
+    {
+      "name": "Deleting data preserves notes, shell and foreign caches",
+      "status": "PASS",
+      "ms": 115
+    },
+    {
+      "name": "Normal entry auto-opens study and preserves deep-link fragment",
+      "status": "PASS",
+      "ms": 104
+    },
+    {
+      "name": "Existing active worker does not bypass new-worker activation",
+      "status": "PASS",
+      "ms": 190
+    },
+    {
+      "name": "Failed replacement worker stops before data fetch",
+      "status": "PASS",
+      "ms": 88
+    },
+    {
+      "name": "Previous data revisions and unverified current entries are never reused",
+      "status": "PASS",
+      "ms": 105
+    },
+    {
+      "name": "Missing WebCrypto is rejected before downloading even in temporary mode",
+      "status": "PASS",
+      "ms": 7
+    },
+    {
+      "name": "Storage persistence denial is reported without a false guarantee",
+      "status": "PASS",
+      "ms": 6
+    }
+  ],
+  "realData": {
+    "bytes": 140950653,
+    "streamSHA256": "0419352b60ba76121d929d72b8d3bf288f9b97307f9a4a4e9764e3eb1b3573bd",
+    "maxConcurrentDownloads": 2,
+    "maxExplicitArrayBytes": 18874368
+  },
+  "status": "PASS",
+  "sourceCommit": "cc81364e21dd749b0e69a27c4edc8a9a75603003",
+  "testedFilesSHA256": {
+    "peschitta.html": "954c7a1dc2ed3216849d84137e135a55d0d544fa04259e37348d118e6682f337",
+    "peschitta-loader.js": "7200d4a2f25e5c73794283ab650103329052a851e5fa063e6ccb86e5cd190cea",
+    "peschitta-manifest.js": "0035af445a12288f64084b8ae9a076f9d42d39722ba3ac68134d43b51924d7c1",
+    "peschitta-sw.js": "b7d8ed8fa50699aa6b6c5f509c025b64cb503725c0cb92f0327a83cd32b26a23"
+  }
+}
